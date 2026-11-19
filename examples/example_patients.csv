@@ -1,0 +1,3 @@
+id,mask_path,1a_consciousness,1b_questions,1c_commands,2_gaze,3_visual_fields,4_facial_palsy,5a_motor_arm_left,5b_motor_arm_right,6a_motor_leg_left,6b_motor_leg_right,7_ataxia,8_sensory,9_language,10_dysarthria,11_extinction
+synthetic_left_with_nihss,fake_ROI_large_left.nii.gz,1,2,1,1,0,2,0,3,0,2,0,1,2,1,0
+synthetic_left_no_nihss,fake_ROI_large_left.nii.gz,,,,,,,,,,,,,,,

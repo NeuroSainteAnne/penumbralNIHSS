@@ -1,0 +1,9 @@
+# Kaffenberger atlas (not redistributable), original and MNI version
+MRI-atlasV3*.nii*
+release/MRI-atlasV3.nii.gz
+release/MRI-atlasV3-MNI.nii.gz
+
+# Environments
+.venv/
+__pycache__/
+.ipynb_checkpoints/

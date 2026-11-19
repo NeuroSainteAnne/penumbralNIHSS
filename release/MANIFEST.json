@@ -1,0 +1,41 @@
+{
+  "python": "3.11.18",
+  "sklearn": "1.2.2",
+  "nibabel": "5.4.2",
+  "files": {
+    "simulated_nihss_models.joblib": "b8709075576a46c300bd7a188484838d1759b8ca3d6fe2d680a33f0b7d3961f4",
+    "reference_grid.nii.gz": "a71e9f3584d497f3bf5035ba67afc70c82bfd71edf10ff4d1df5bc57ebed2358",
+    "kaffenberger_to_mni.json": "273a906970afade5e35a7e41807f55a67c2e06e4f7f4e99c8b0c1abe0cb5015f"
+  },
+  "reference_grid_shape": [
+    256,
+    256,
+    25
+  ],
+  "reference_grid_affine": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -127.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -145.5
+    ],
+    [
+      0.0,
+      0.0,
+      7.400000095367432,
+      -72.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}
