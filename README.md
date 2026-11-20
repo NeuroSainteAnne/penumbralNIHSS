@@ -2,8 +2,6 @@
 
 Inference code for the **penumbralNIHSS**, a score quantifying the clinical–radiological mismatch in acute ischemic stroke from a DWI ischemic core mask and the detailed NIHSS.
 
-> Benzakoun J, Thirion B, Le Berre A, Lemmens R, Wouters A, Naggara O, Oppenheim C, Turc G. *Machine-learning quantification of clinical-radiological mismatch in acute ischemic stroke.* Neuroscience Informatics (in press). [DOI to be added]
-
 **Research use only.** This software is not a medical device, has not been validated outside its development cohort, and must not be used for clinical decision-making.
 
 ## What it does
@@ -39,7 +37,7 @@ The Kaffenberger atlas itself is **not** included (see Step 1). It is built in M
 The models were trained with scikit-learn 1.2.2, which requires Python 3.10 or 3.11 and NumPy < 2. The provided conda environment pins these versions:
 
 ```bash
-git clone https://github.com/[ACCOUNT]/penumbralNIHSS.git
+git clone https://github.com/[ANONYMIZED]/penumbralNIHSS.git
 cd penumbralNIHSS
 conda env create -f environment.yml
 conda activate penumbralnihss
@@ -144,8 +142,7 @@ Subscores follow Rajashekar et al. (Stroke Vasc Neurol 2022): consciousness (1a�
 
 ## License
 
-Code: [LICENSE, e.g. MIT]. The Kaffenberger atlas and the MNI template remain under their own terms of use.
+Code: [MIT LICENSE](LICENSE). The Kaffenberger atlas and the MNI template remain under their own terms of use.
 
 ## Contact
-
-Dr Johanna Benzakoun — [email]
+ANONYMIZED
