@@ -15,8 +15,8 @@ It also checks that the exported models reproduce the hyperacute predictions
 stored in dataframe_h0.pkl (patients not used in training only).
 
 Usage:
-    python export_models.py --results-dir results/Rajashekar \
-        --grid-source atlas/ADHD200_parcellate_400_mydiff.nii.gz \
+    python export_models.py --results-dir results/Models \
+        --grid-source atlas/source_atlas.nii.gz \
         --atlas atlas/MRI-atlasV3.nii.gz \
         --atlas-mni atlas/MRI-atlasV3-MNI.nii.gz \
         --out-dir release/
@@ -52,8 +52,8 @@ def sha256(path):
 def main():
     p = argparse.ArgumentParser(description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--results-dir", default="results/Rajashekar")
-    p.add_argument("--grid-source", default="atlas/ADHD200_parcellate_400_mydiff.nii.gz",
+    p.add_argument("--results-dir", default="results/Models")
+    p.add_argument("--grid-source", default="atlas/source_atlas.nii.gz",
                    help="Image whose geometry was used for all training masks")
     p.add_argument("--atlas", default="atlas/MRI-atlasV3.nii.gz",
                    help="Original Kaffenberger atlas")
